@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Complaint</title>
+</head>
+<body>
+    <h2>Update Complaint</h2>
+    <form method="post">
+        <input type ="text" name="Student_name" value="{{ c[1] }}" required><br><br>
+        <input type ="text" name="issue_type" value="{{ c[2] }}" required><br><br>
+        <textarea name ="description" required>{{ c[3] }}</textarea><br><br>
+        <button type="submit">Update</button>
+    </form>
+    
+</body>
+</html>

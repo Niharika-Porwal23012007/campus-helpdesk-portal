@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Complaints</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <h2>All Complaints</h2>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Student Name</th>
+            <th>Issue Type</th>
+            <th>Description</th>
+            <th>Date</th>
+            <th>Action</th>
+        </tr>
+        {% for c in complaints %}
+        <tr>
+            <td>{{ c[0] }}</td>
+            <td>{{ c[1] }}</td>
+            <td>{{ c[2] }}</td>
+            <td>{{ c[3] }}</td>
+            <td>{{ c[4] }}</td>
+            <td><a href="/delete/{{ c[0] }}">Delete</a></td>
+            <td><a href="/update/{{ c[0]}}">Update</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
